@@ -142,3 +142,15 @@ footer span:nth-child(2){color:#d8bd96}
 .arts-record p{margin:0;color:#c0b19d;font-size:.87rem;line-height:1.7}
 .arts-record.restricted-record{grid-column:1/-1}
 @media(max-width:650px){.arts-records{grid-template-columns:1fr}.arts-record.restricted-record{grid-column:auto}.arts-record{padding:18px;min-height:0}}
+
+
+/* Factions archive — the power behind the throne remains redacted */
+.factions-section{margin-top:30px;scroll-margin-top:24px}
+.factions-heading{padding:20px 4px 18px;border-bottom:1px solid #725333;margin-bottom:16px}
+.factions-heading h2{font-family:"IM Fell English",serif;font-weight:400;font-size:clamp(2rem,4vw,3.2rem);color:#ead8bd;margin:5px 0 8px;text-shadow:0 0 18px rgba(215,170,113,.12)}
+.factions-intro{color:#c0b19d;max-width:760px;line-height:1.65;margin:0;font-size:.94rem}
+.faction-records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.faction-record{display:flex;gap:18px;padding:22px;min-height:145px}
+.faction-record h3{margin:2px 0 10px;color:#e0bd84;font-size:.88rem;letter-spacing:.12em;font-weight:400}
+.faction-record p{margin:0;color:#c0b19d;font-size:.87rem;line-height:1.7}
+@media(max-width:650px){.faction-records{grid-template-columns:1fr}.faction-record{padding:18px;min-height:0}}
